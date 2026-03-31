@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smart-team-finder/static/css/main.e6c13ad2.css",
+    "main.js": "/smart-team-finder/static/js/main.3074a174.js",
+    "index.html": "/smart-team-finder/index.html",
+    "main.e6c13ad2.css.map": "/smart-team-finder/static/css/main.e6c13ad2.css.map",
+    "main.3074a174.js.map": "/smart-team-finder/static/js/main.3074a174.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3074a174.js"
+  ]
+}
